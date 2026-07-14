@@ -1,0 +1,4 @@
+interface:
+  display_name: "凝胶泳道分析"
+  short_description: "AI识别、背景校正、条带定量及Rf与MW标定的凝胶泳道分析"
+  default_prompt: "使用 $gel-lane-analysis 分析一维凝胶或 Western blot 图像，并输出可追溯的泳道、条带与定量结果。"
